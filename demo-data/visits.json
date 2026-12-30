@@ -1,0 +1,45 @@
+{
+ "version": 1,
+ "visits": {
+  "P0005": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-13T12:28:00-05:00",
+   "undone_at": null
+  },
+  "P0009": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-16T15:56:00-05:00",
+   "undone_at": null
+  },
+  "P0018": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-10T15:59:00-05:00",
+   "undone_at": null
+  },
+  "P0023": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-18T12:34:00-05:00",
+   "undone_at": null
+  },
+  "P0026": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-16T12:55:00-05:00",
+   "undone_at": null
+  },
+  "P0029": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-14T12:16:00-05:00",
+   "undone_at": null
+  },
+  "P0033": {
+   "previous_status": "pending",
+   "visited_at": "2026-12-17T15:44:00-05:00",
+   "undone_at": null
+  },
+  "P0001": {
+   "previous_status": "interested",
+   "visited_at": "2026-12-15T10:20:00-05:00",
+   "undone_at": null
+  }
+ }
+}

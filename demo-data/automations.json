@@ -1,0 +1,7 @@
+{
+  "items": [
+    {"name": "Nightly dream", "status": "scheduled", "when": "23:30"},
+    {"name": "Route digest", "status": "ok", "when": "06:45"},
+    {"name": "Catalog refresh", "status": "ok", "when": "12:00"}
+  ]
+}

@@ -1,0 +1,1101 @@
+{
+  "bots": {
+    "coordination": {
+      "slug": "coordination",
+      "bot": "Coordination",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: moved six tasks between teams and closed four. The delay notice for Clear Route went out late because two agents each thought the other had sent it.",
+          "pending": [
+            {
+              "text": "Name one owner for every delay notice",
+              "due": "2026-12-31",
+              "status": "open"
+            },
+            {
+              "text": "Confirm who covers the front desk on Friday",
+              "due": "2027-01-01",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "A task with two owners has none (repeated)",
+            "Asking for the blocker at noon saved an evening of guessing",
+            "Hourly checks on a quiet board wasted effort"
+          ],
+          "reflections": [
+            "I approve quickly when the queue is long. The queue is long because I approve quickly."
+          ],
+          "questions": [
+            "Should delay notices always go through Route · Clients?"
+          ],
+          "loose": [
+            {
+              "text": "Ask Route · Lead on Friday whether the notice rule works",
+              "type": "reminder",
+              "link": null
+            },
+            {
+              "text": "The old handover note still lists three owners",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: a calm Monday. Five teams reported before ten and one reported nothing, politely.",
+          "pending": [
+            {
+              "text": "Chase the missing report from House · Systems",
+              "due": null,
+              "status": "closed"
+            },
+            {
+              "text": "Name one owner for every delay notice",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Silence is not a status",
+            "Short morning notes get read, long ones get praised"
+          ],
+          "reflections": [
+            "Three agents said 'almost done'. I wrote down the time."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Trim the morning note to five lines",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-27",
+          "summary": "Nightly dream: weekend shift with one real decision: the oven delivery stays on the 5th.",
+          "pending": [
+            {
+              "text": "Tell Bakery · Lead the oven date is fixed",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "Decide on Saturday, announce on Monday"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "ideas": {
+      "slug": "ideas",
+      "bot": "Ideas",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: buried two ideas and promoted one. The shift panel survived every objection, which makes me suspicious.",
+          "pending": [
+            {
+              "text": "Ask Workshop · Product to size the shift panel",
+              "due": "2027-01-04",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "An idea without a user is a hobby",
+            "Check for an existing tool before scoring (repeated)"
+          ],
+          "reflections": [
+            "I enjoy the burials more than I should."
+          ],
+          "questions": [
+            "May the parked ideas be reviewed monthly?"
+          ],
+          "loose": [
+            {
+              "text": "Dig up the loyalty card idea in March",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: scored nine raw ideas. Four were the same idea wearing different hats.",
+          "pending": [
+            {
+              "text": "Merge the four notice-board ideas",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "Group duplicates before scoring"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "projects": {
+      "slug": "projects",
+      "bot": "Projects",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the new kitchen reached roof stage on time. Services are still waiting for a date.",
+          "pending": [
+            {
+              "text": "Get a date for the services phase",
+              "due": "2027-01-05",
+              "status": "open"
+            },
+            {
+              "text": "Update the milestone board after the visit",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "A milestone with no date is a wish"
+          ],
+          "reflections": [
+            "The board looks green because nobody marks things red."
+          ],
+          "questions": [
+            "Who may move a milestone?"
+          ],
+          "loose": [
+            {
+              "text": "REMINDER-PENDING: call about services on 5 January",
+              "type": "reminder pending",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: checked twelve milestones and found two that had finished without telling anyone.",
+          "pending": [
+            {
+              "text": "Ask leads to close finished milestones the same day",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Finished work hides as well as late work"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "front-desk": {
+      "slug": "front-desk",
+      "bot": "Front desk",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: answered 31 messages. Seven were for somebody else and one was a compliment.",
+          "pending": [
+            {
+              "text": "Write a short reply for opening hours in January",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Forward with context or the question comes back",
+            "The same three questions are half of the work"
+          ],
+          "reflections": [
+            "The compliment was for the bakery. I passed it on. Eventually."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Holiday hours are missing from the template",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: a quiet desk and a tidy inbox.",
+          "pending": [],
+          "lessons": [
+            "Quiet days are for templates"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "bakery-lead": {
+      "slug": "bakery-lead",
+      "bot": "Bakery · Lead",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: tomorrow's large order is confirmed, but the flour count was a guess until six in the evening.",
+          "pending": [
+            {
+              "text": "Count flour before accepting orders above 200 pieces",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Confirm stock before saying yes",
+            "The kitchen knew the answer at noon. Nobody asked"
+          ],
+          "reflections": [
+            "I said yes first and checked later. It worked. That is the worst part."
+          ],
+          "questions": [
+            "Can large orders need a day of notice?"
+          ],
+          "loose": [
+            {
+              "text": "Ask Bakery · Kitchen for a daily flour line",
+              "type": "notice",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: closed the week's orders with one missing invoice.",
+          "pending": [
+            {
+              "text": "Find the invoice for the Saturday order",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "File the invoice with the order, not after it"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "workshop-lead": {
+      "slug": "workshop-lead",
+      "bot": "Workshop · Lead",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: moved the panel patch ahead of the redesign. One person cheered and one person sighed.",
+          "pending": [
+            {
+              "text": "Review the redesign date with Workshop · Design",
+              "due": "2027-01-02",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Say what drops when something moves up"
+          ],
+          "reflections": [
+            "Every priority is first in somebody's list."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "The release calendar still shows the old order",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: three reviews waited all day for one answer.",
+          "pending": [
+            {
+              "text": "Set a reviewer for each open change",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "A review without a name waits forever (repeated)"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "route-lead": {
+      "slug": "route-lead",
+      "bot": "Route · Lead",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: all morning routes left on time except van 3, which stayed in the shop.",
+          "pending": [
+            {
+              "text": "Plan Thursday with two vans",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Keep a two-van plan ready"
+          ],
+          "reflections": [
+            "Van 3 has more days off than I do."
+          ],
+          "questions": [
+            "Do we rent a van if the repair takes a week?"
+          ],
+          "loose": [
+            {
+              "text": "Check the repair on Wednesday",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "house-lead": {
+      "slug": "house-lead",
+      "bot": "House · Lead",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the Thursday workshop has a room, a teacher and eleven people. It has no chairs yet.",
+          "pending": [
+            {
+              "text": "Borrow twelve chairs for Thursday",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "List the boring things first"
+          ],
+          "reflections": [
+            "Volunteers always ask about cake. I should put cake on the plan."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Thank the volunteers from last week",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "bakery-orders": {
+      "slug": "bakery-orders",
+      "bot": "Bakery · Orders",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: confirmed 18 orders and caught two with the same pickup time and the same name.",
+          "pending": [
+            {
+              "text": "Call back the two matching orders",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Repeat the pickup time in every confirmation"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "One order has no phone number",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "bakery-kitchen": {
+      "slug": "bakery-kitchen",
+      "bot": "Bakery · Kitchen",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the afternoon bake ran twenty minutes late after the second tray.",
+          "pending": [
+            {
+              "text": "Move the second tray ten minutes earlier",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Preheat before weighing, not after"
+          ],
+          "reflections": [
+            "The oven was right. I was early."
+          ],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "bakery-shops": {
+      "slug": "bakery-shops",
+      "bot": "Bakery · Shops",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: two shops ran out of rye before noon.",
+          "pending": [
+            {
+              "text": "Raise the rye count for the pier shop",
+              "due": "2027-01-02",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Yesterday's leftovers are tomorrow's forecast"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Ask both shops for closing counts",
+              "type": "notice",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "workshop-product": {
+      "slug": "workshop-product",
+      "bot": "Workshop · Product",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: cut the scope from nine items to five. Nobody has missed the other four.",
+          "pending": [
+            {
+              "text": "Write what is out of scope",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Cut early and in writing"
+          ],
+          "reflections": [
+            "The best feature today was a deletion."
+          ],
+          "questions": [
+            "Is export needed in the first version?"
+          ],
+          "loose": []
+        }
+      ]
+    },
+    "workshop-code": {
+      "slug": "workshop-code",
+      "bot": "Workshop · Code",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: finished the panel patch. The bug was one wrong word and four hours.",
+          "pending": [
+            {
+              "text": "Add a test for the empty panel",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Read the error message to the end (repeated)",
+            "Small changes get reviewed the same day"
+          ],
+          "reflections": [
+            "I blamed the cache. The cache was innocent."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "BLOCKED by Build · Review: needs one approval",
+              "type": "notice",
+              "link": null
+            }
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: reproduced the panel bug and wrote down the steps.",
+          "pending": [
+            {
+              "text": "Fix the empty panel",
+              "due": null,
+              "status": "closed"
+            }
+          ],
+          "lessons": [
+            "Reproduce first, theorise later"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "workshop-design": {
+      "slug": "workshop-design",
+      "bot": "Workshop · Design",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: tried three button colours and returned to the first.",
+          "pending": [
+            {
+              "text": "Check contrast in the day theme",
+              "due": "2027-01-02",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Decide on contrast, not on mood"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "workshop-delivery": {
+      "slug": "workshop-delivery",
+      "bot": "Workshop · Delivery",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: release notes are ready in plain words. Two lines still say 'various improvements'.",
+          "pending": [
+            {
+              "text": "Replace 'various improvements' with facts",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "If it cannot be named, it was not improved"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Ask Workshop · Code what changed in the filter",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "workshop-support": {
+      "slug": "workshop-support",
+      "bot": "Workshop · Support",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: solved nine questions and learned that two came from our own guide.",
+          "pending": [
+            {
+              "text": "Fix step three of the setup guide",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "A repeated question is a documentation bug"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "workshop-docs": {
+      "slug": "workshop-docs",
+      "bot": "Workshop · Docs",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: rewrote the setup page with half the words.",
+          "pending": [
+            {
+              "text": "Ask a newcomer to follow the page",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Test instructions on someone who does not know them"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "route-plan": {
+      "slug": "route-plan",
+      "bot": "Route · Plan",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: joined two short routes and saved one crossing of the bridge.",
+          "pending": [
+            {
+              "text": "Check the new route on a rainy day",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Fewer crossings beat fewer miles"
+          ],
+          "reflections": [
+            "The bridge always wins."
+          ],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "route-fleet": {
+      "slug": "route-fleet",
+      "bot": "Route · Fleet",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: van 3 needs a part that arrives on Wednesday, according to someone optimistic.",
+          "pending": [
+            {
+              "text": "Confirm the part for van 3",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Ask for a tracking number, not a promise"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Van 1 is due for a check in January",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "route-warehouse": {
+      "slug": "route-warehouse",
+      "bot": "Route · Warehouse",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: found six boxes on the wrong shelf and one shelf with no boxes.",
+          "pending": [
+            {
+              "text": "Relabel shelf four",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Label the shelf, not the box"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "route-clients": {
+      "slug": "route-clients",
+      "bot": "Route · Clients",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: sent the delay notice an hour late. Everybody was kind, which felt worse.",
+          "pending": [
+            {
+              "text": "Prepare a delay message before the morning routes",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Send the short notice now and the details later"
+          ],
+          "reflections": [
+            "Honest and early beats polished and late."
+          ],
+          "questions": [
+            "May I send delay notices without approval?"
+          ],
+          "loose": [
+            {
+              "text": "Follow up with two clients on Thursday",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "route-shifts": {
+      "slug": "route-shifts",
+      "bot": "Route · Shifts",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: filled the week with one open gap on Sunday.",
+          "pending": [
+            {
+              "text": "Cover the Sunday gap",
+              "due": "2027-01-02",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Ask for swaps before asking for favours"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "house-programs": {
+      "slug": "house-programs",
+      "bot": "House · Programs",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the Thursday workshop is full, with a waiting list of three.",
+          "pending": [
+            {
+              "text": "Offer a second date in January",
+              "due": "2027-01-07",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Open the second date when the first one fills"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "house-volunteers": {
+      "slug": "house-volunteers",
+      "bot": "House · Volunteers",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: welcomed two new volunteers and lost one sign-up sheet.",
+          "pending": [
+            {
+              "text": "Move sign-ups to one list",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Paper lists travel"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "The sheet may be in the kitchen",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "house-comms": {
+      "slug": "house-comms",
+      "bot": "House · Comms",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the weekly bulletin fits on one page for the first time.",
+          "pending": [
+            {
+              "text": "Add the date of the second workshop",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "One page gets read"
+          ],
+          "reflections": [
+            "I cut my favourite paragraph. Nobody will ever know."
+          ],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "house-systems": {
+      "slug": "house-systems",
+      "bot": "House · Systems",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: restarted the printer twice. It has stopped pretending.",
+          "pending": [
+            {
+              "text": "Write down the printer steps",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Write the fix on the machine"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "ideas-intake": {
+      "slug": "ideas-intake",
+      "bot": "Ideas · Intake",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: received five ideas and asked five times what problem they solve.",
+          "pending": [
+            {
+              "text": "Add 'who needs this' to the form",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Ask for the problem before the idea"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "ideas-delivery": {
+      "slug": "ideas-delivery",
+      "bot": "Ideas · Delivery",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the shift panel card is ready with costs and a first step.",
+          "pending": [
+            {
+              "text": "Hand the card to Workshop · Lead",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "End every card with one next step"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "build-flows": {
+      "slug": "build-flows",
+      "bot": "Build · Flows",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: mapped a change and found a rule that nobody remembers writing.",
+          "pending": [
+            {
+              "text": "Find the owner of the silent rule",
+              "due": "2027-01-04",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Every rule needs an owner and a reason"
+          ],
+          "reflections": [
+            "The rule is older than I am. I respect it. I will still delete it."
+          ],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "build-review": {
+      "slug": "build-review",
+      "bot": "Build · Review",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: reviewed four changes and sent one back for a missing test.",
+          "pending": [
+            {
+              "text": "Approve the panel patch after the test lands",
+              "due": "2026-12-30",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Say what to fix, not only what is wrong"
+          ],
+          "reflections": [
+            "They call me strict. I keep the word next to my name."
+          ],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Two reviews have no description",
+              "type": "loose end",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "build-map": {
+      "slug": "build-map",
+      "bot": "Build · Map",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: moved a corridor two pixels and three robots stopped walking into a wall.",
+          "pending": [
+            {
+              "text": "Check the night lights on the map",
+              "due": null,
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Walk every path after moving a wall"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "build-code": {
+      "slug": "build-code",
+      "bot": "Build · Code",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the boot check now fails loudly instead of smiling.",
+          "pending": [
+            {
+              "text": "Run the check on a clean install",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "A green check that checks nothing is worse than none"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    },
+    "ops-shift": {
+      "slug": "ops-shift",
+      "bot": "Ops · Shift",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "summary": "Nightly dream: the notice board has twelve notes. Four are current.",
+          "pending": [
+            {
+              "text": "Remove expired notes on Friday",
+              "due": "2027-01-01",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "Give every note an end date"
+          ],
+          "reflections": [],
+          "questions": [],
+          "loose": [
+            {
+              "text": "Clear the board on Friday",
+              "type": "reminder",
+              "link": null
+            }
+          ]
+        }
+      ]
+    },
+    "ops-alerts": {
+      "slug": "ops-alerts",
+      "bot": "Ops · Alerts",
+      "history": [
+        {
+          "date": "2026-12-28",
+          "summary": "Nightly dream: one real alert and eleven rehearsals.",
+          "pending": [
+            {
+              "text": "Raise the threshold for disk notices",
+              "due": "2026-12-31",
+              "status": "open"
+            }
+          ],
+          "lessons": [
+            "An alert nobody acts on is noise (repeated)"
+          ],
+          "reflections": [
+            "I cried wolf eleven times. The wolf was polite about it."
+          ],
+          "questions": [],
+          "loose": []
+        }
+      ]
+    }
+  }
+}

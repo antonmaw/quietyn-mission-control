@@ -1,0 +1,13 @@
+:root {
+  --bg: #102028;
+  --bg-2: #17303a;
+  --card: #1c3a44;
+  --line: #2f5a64;
+  --text: #e7f6f4;
+  --muted: #9ec4c0;
+  --accent: #f2c14e;
+  --accent-2: #5ec8c0;
+  --ok: #7ddea0;
+  --font: "Segoe UI", "IBM Plex Sans", sans-serif;
+  --logo: "Mission Control";
+}

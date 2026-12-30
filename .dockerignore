@@ -1,0 +1,11 @@
+.git
+.venv
+data
+config.json
+.env
+__pycache__
+*.pyc
+docs/gallery
+docs/screenshots/hero.png
+static-demo
+dreams

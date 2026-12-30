@@ -1,0 +1,25 @@
+{
+  "note": "Fictional contacts for the demo",
+  "clients": [
+    {
+      "name": "Harbor Cafe",
+      "status": "active",
+      "org": "bakery"
+    },
+    {
+      "name": "Lumen Studio",
+      "status": "proposal",
+      "org": "workshop"
+    },
+    {
+      "name": "Central Market",
+      "status": "active",
+      "org": "route"
+    },
+    {
+      "name": "Neighbourhood Library",
+      "status": "follow-up",
+      "org": "house"
+    }
+  ]
+}

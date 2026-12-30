@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quietyn Mission Control</title>
+  <link rel="icon" href="/themes/logo.svg">
+  <link rel="stylesheet" href="/themes/night.css" id="temaCss">
+  <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/maps/world-3d/world.css">
+  <link rel="stylesheet" href="/maps/conquest/conquest.css">
+</head>
+<body class="mapa-oficina">
+  <div class="chip-strip" id="chipStrip"></div>
+  <header class="top">
+    <div class="marca">
+      <img src="/themes/logo.svg" alt="" width="28" height="28">
+      <h1 data-i18n="title">Quietyn Mission Control</h1>
+    </div>
+    <div class="reloj">
+      <b id="hora">--:--</b>
+      <span class="lugar" id="lugar">Example Harbor</span>
+      <span class="weather" id="weather"></span>
+    </div>
+    <div class="acciones">
+      <label class="org"><span data-i18n="org">Organization</span>
+        <select id="org"></select>
+      </label>
+      <div class="seg" id="mapaSeg" role="group" aria-label="Map">
+        <button type="button" data-mapa="oficina" class="on" data-i18n="mapOffice">Office</button>
+        <button type="button" data-mapa="ciudad" data-i18n="mapCity">City</button>
+        <button type="button" data-mapa="mundo" data-i18n="mapWorld">3D world</button>
+        <button type="button" data-mapa="conquista" data-i18n="mapConquest">Conquest</button>
+        <button type="button" data-mapa="legacy" data-i18n="mapLegacy" hidden>Legacy</button>
+      </div>
+      <div class="seg" id="temaSeg" role="group" aria-label="Theme">
+        <button type="button" data-theme="auto" data-i18n="themeAuto">Auto</button>
+        <button type="button" data-theme="day" data-i18n="themeDay">Day</button>
+        <button type="button" data-theme="night" class="on" data-i18n="themeNight">Night</button>
+        <button type="button" data-theme="harbor" data-i18n="themeHarbor">Harbor</button>
+      </div>
+      <button type="button" id="fullBtn" data-i18n="fullscreen">Full screen</button>
+      <button type="button" id="updateAll" class="primary" data-i18n="updateAll">Update all</button>
+      <div class="seg" id="idiomaSeg" role="group" aria-label="Language">
+        <button type="button" data-lang="en" class="on">EN</button>
+        <button type="button" data-lang="es">ES</button>
+      </div>
+      <a class="setup" href="/marketplace.html" data-i18n="marketplace">Marketplace</a>
+      <a class="setup" href="/onboarding.html" data-i18n="setup">Setup</a>
+    </div>
+  </header>
+  <main>
+    <p class="demo-badge" id="demoBadge" data-i18n="demoBadge" hidden>Demo data — fictional</p>
+    <p class="place-tip" id="placeTip" hidden><span data-i18n="placeTip">The sky still follows a sample place. Set your city:</span> <a href="/onboarding.html#location" data-i18n="placeTipLink">choose it in Setup</a> <span data-i18n="placeTipOr">or run</span> <code>python3 -m core location</code></p>
+    <section class="kpi-row">
+      <div class="kpis" id="kpis"></div>
+      <div id="agentsSlot"></div>
+    </section>
+    <section class="cuerpo">
+      <div class="izq">
+        <div class="map-card">
+          <div class="map-tools">
+            <div class="seg" id="conquestSeg" role="group" aria-label="Conquest map view" hidden>
+              <button type="button" data-conquest-view="street" data-i18n="streetView">Street map</button>
+              <button type="button" data-conquest-view="territories" data-i18n="territoriesView">Territories</button>
+            </div>
+            <button type="button" data-map-tool="left" data-i18n="rotateLeft" hidden>Rotate left</button>
+            <button type="button" data-map-tool="right" data-i18n="rotateRight" hidden>Rotate right</button>
+            <button type="button" data-map-tool="out" data-i18n="zoomOut">Zoom out</button>
+            <button type="button" data-map-tool="in" data-i18n="zoomIn">Zoom in</button>
+            <button type="button" data-map-tool="fit" data-i18n="fitAll">Fit</button>
+            <button type="button" data-map-tool="full" data-i18n="fullscreen">Full screen</button>
+          </div>
+          <div class="ciudad" id="ciudad">
+            <div class="escena" id="escena">
+              <div id="mundo"></div>
+              <div id="mundo3d"></div>
+              <div id="ciudadVista" hidden></div>
+              <div id="conquestVista" hidden></div>
+              <div id="streetVista" hidden></div>
+              <div id="legacyVista" hidden></div>
+            </div>
+            <button type="button" id="salirFull" data-i18n="exitFullscreen">Exit full screen</button>
+            <aside id="ficha" aria-live="polite" hidden></aside>
+          </div>
+        </div>
+        <div id="statusChips" class="status-chips"></div>
+        <div id="belowMap" class="below-map"></div>
+      </div>
+      <aside class="lateral" id="lateral"></aside>
+    </section>
+    <section class="pipeline" id="pipelineSlot"></section>
+    <section class="trio" id="trioSlot"></section>
+    <section class="bot-grid-wrap" id="botSlot"></section>
+    <section class="bottom-row" id="bottomSlot"></section>
+    <section class="fila" id="fila"></section>
+    <section id="wideSlot"></section>
+    <footer class="pie" id="pie">Demo with fictional organizations. No real data. Thank you for the electricity.</footer>
+    <p class="refresh muted" id="refreshAt"></p>
+  </main>
+  <script src="/maps/city-build/geo.js"></script>
+  <script src="/maps/city-build/build.js"></script>
+  <script src="/maps/pixel-office/sky.js"></script>
+  <script src="/light.js"></script>
+  <script src="/agent_card.js"></script>
+  <script src="/maps/pixel-office/office_pixel.js"></script>
+  <script src="/maps/conquest/conquest.js"></script>
+  <script src="/map-payload.js"></script>
+  <script src="/city.js"></script>
+  <script src="/world_boot.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

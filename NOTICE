@@ -1,0 +1,36 @@
+Mission Control
+Copyright the Mission Control contributors.
+
+This product includes the following third-party skills under the Apache License 2.0.
+Each skill folder keeps its own LICENSE.txt.
+
+Apache-2.0 skills, vendored from anthropics/skills:
+
+- skills/vendor/academy-guide/LICENSE.txt
+- skills/vendor/algorithmic-art/LICENSE.txt
+- skills/vendor/brand-guidelines/LICENSE.txt
+- skills/vendor/discernment-nudge/LICENSE.txt
+- skills/vendor/frontend-design/LICENSE.txt
+- skills/vendor/internal-comms/LICENSE.txt
+- skills/vendor/mcp-builder/LICENSE.txt
+- skills/vendor/pdf/LICENSE.txt
+- skills/vendor/skill-creator/LICENSE.txt
+- skills/vendor/slack-gif-creator/LICENSE.txt
+- skills/vendor/theme-factory/LICENSE.txt
+- skills/vendor/web-artifacts-builder/LICENSE.txt
+- skills/vendor/webapp-testing/LICENSE.txt
+
+The Apache License 2.0 text is the LICENSE.txt file in each of those folders.
+You may obtain a copy of the licence at https://www.apache.org/licenses/LICENSE-2.0
+
+Other vendored skills keep the MIT notice in their own folders.
+
+skills/find-skills is adapted from vercel-labs/skills (MIT), https://github.com/vercel-labs/skills
+skills/ai-berkshire has no copy of AI Berkshire. It links to the original by xbtlin (MIT), https://github.com/xbtlin/ai-berkshire
+
+Three.js, the glTF loader and the meshoptimizer code inside it are MIT. See the notices inside those files.
+Leaflet is BSD-2-Clause, MapLibre GL JS is BSD-3-Clause and MapLibre GL Leaflet is ISC. See maps/street/vendor/.
+Street map tiles: OpenFreeMap, OpenMapTiles and OpenStreetMap contributors (ODbL), and Esri and its sources.
+Kenney, KayKit, and Quaternius models are CC0 1.0. See ASSETS-LICENSES.md.
+Weather and city search: Open-Meteo (CC BY 4.0), https://open-meteo.com/
+Address search: OpenStreetMap contributors (ODbL), through Nominatim, https://www.openstreetmap.org/copyright

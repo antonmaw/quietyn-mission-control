@@ -1,0 +1,7 @@
+{
+  "id": "contacts",
+  "source": "crm",
+  "slot": "main",
+  "title": "Contacts",
+  "kind": "card"
+}

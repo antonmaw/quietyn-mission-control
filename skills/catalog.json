@@ -1,0 +1,1066 @@
+{
+  "skills": [
+    {
+      "name": "mission-control-install",
+      "category": "Mission Control",
+      "summary": "Install, wizard, and first run.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-install/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mission-control-customize",
+      "category": "Mission Control",
+      "summary": "Set organization, theme, panels, and map.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-customize/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mission-control-add-panel",
+      "category": "Mission Control",
+      "summary": "Add a panel folder to the dashboard.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-add-panel/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mission-control-add-connector",
+      "category": "Mission Control",
+      "summary": "Add a GitHub, JSON, CSV, or agents connector.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-add-connector/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mission-control-build-map",
+      "category": "Mission Control",
+      "summary": "Build the user's own map with their agents, projects and colours.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-build-map/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mission-control-report",
+      "category": "Mission Control",
+      "summary": "Post heartbeat, task, dream, usage, and idea reports.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/mission-control-report/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "goal",
+      "category": "Agents and review",
+      "summary": "Lock one outcome and keep going until it is delivered.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/goal/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "find-skills",
+      "category": "Agents and review",
+      "summary": "Find an existing skill before writing a new one.",
+      "author": "Adapted from vercel-labs/skills",
+      "licence": "MIT",
+      "href": "/skills/find-skills/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "nightly-dream",
+      "category": "Agents and review",
+      "summary": "Nightly self-review: loose ends, lessons and pending items, shown on the maps.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/nightly-dream/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "bot-designer",
+      "category": "Agents and review",
+      "summary": "Design one bot with one job, its limits, its voice and its nightly review.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/bot-designer/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "youtube-transcripts",
+      "category": "Agents and review",
+      "summary": "Get the text of YouTube videos for free, on your own machine.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/youtube-transcripts/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/diagnosing-superpowers",
+      "category": "Agents and review",
+      "summary": "Explain why a skills session went wrong.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/diagnosing-superpowers/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/using-superpowers",
+      "category": "Agents and review",
+      "summary": "Find and invoke the right skill at the start of a task.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/using-superpowers/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/writing-skills",
+      "category": "Agents and review",
+      "summary": "Create, edit, and verify agent skills.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/writing-skills/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/skill-creator",
+      "category": "Agents and review",
+      "summary": "Create, edit, and measure agent skills.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/skill-creator/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/discernment-nudge",
+      "category": "Agents and review",
+      "summary": "Add a short check of facts and assumptions after a substantive answer.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/discernment-nudge/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vercel-labs/skills",
+      "category": "Agents and review",
+      "summary": "CLI that finds and installs SKILL.md folders.",
+      "author": "Vercel Labs",
+      "licence": "MIT",
+      "href": "https://github.com/vercel-labs/skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "openai/skills",
+      "category": "Agents and review",
+      "summary": "Skills catalog for Codex. The repository licence field is empty.",
+      "author": "OpenAI",
+      "licence": "No licence declared",
+      "href": "https://github.com/openai/skills",
+      "vendored": false,
+      "platforms": [
+        "Codex"
+      ]
+    },
+    {
+      "name": "github/awesome-copilot",
+      "category": "Agents and review",
+      "summary": "Community instructions, agents, and skills for Copilot.",
+      "author": "GitHub",
+      "licence": "MIT",
+      "href": "https://github.com/github/awesome-copilot",
+      "vendored": false,
+      "platforms": [
+        "Codex",
+        "Cursor"
+      ]
+    },
+    {
+      "name": "linkedin-weekly",
+      "category": "Writing",
+      "summary": "Prepare the weekly LinkedIn pack: reminders, drafts and one metric. It never publishes.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/linkedin-weekly/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/internal-comms",
+      "category": "Writing",
+      "summary": "Draft internal updates, FAQs, and incident notes.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/internal-comms/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "anthropics/skills doc-coauthoring",
+      "category": "Writing",
+      "summary": "Co-author a document with a structured review pass.",
+      "author": "Anthropic",
+      "licence": "No LICENSE.txt in the skill folder",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "multi-agent-app-build",
+      "category": "Engineering",
+      "summary": "Build an app with a team of agents: written plan, reviewers, simulation and small pull requests.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/multi-agent-app-build/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/dispatching-parallel-agents",
+      "category": "Engineering",
+      "summary": "Split independent tasks across parallel agents.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/dispatching-parallel-agents/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/finishing-a-development-branch",
+      "category": "Engineering",
+      "summary": "Decide how to integrate finished branch work.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/finishing-a-development-branch/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/receiving-code-review",
+      "category": "Engineering",
+      "summary": "Handle review feedback with verification, not blind agreement.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/receiving-code-review/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/requesting-code-review",
+      "category": "Engineering",
+      "summary": "Ask for a review before merging a finished change.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/requesting-code-review/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/subagent-driven-development",
+      "category": "Engineering",
+      "summary": "Execute a plan with independent subagent tasks.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/subagent-driven-development/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/systematic-debugging",
+      "category": "Engineering",
+      "summary": "Find the cause before proposing a fix.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/systematic-debugging/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/test-driven-development",
+      "category": "Engineering",
+      "summary": "Write the failing test before the implementation.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/test-driven-development/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/using-git-worktrees",
+      "category": "Engineering",
+      "summary": "Isolate feature work in a separate worktree.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/using-git-worktrees/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/verification-before-completion",
+      "category": "Engineering",
+      "summary": "Run verification before claiming the work is done.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/verification-before-completion/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/webapp-testing",
+      "category": "Engineering",
+      "summary": "Test a local web app with Playwright.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/webapp-testing/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/mcp-builder",
+      "category": "Engineering",
+      "summary": "Build an MCP server for an external service.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/mcp-builder/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "anthropics/skills claude-api",
+      "category": "Engineering",
+      "summary": "Build applications on the Claude API.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0 skill licence; linked to keep this tree smaller",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "obra/superpowers",
+      "category": "Engineering",
+      "summary": "Full skills framework. This edition vendors the skill folders and leaves the installer upstream.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "https://github.com/obra/superpowers",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "addyosmani/agent-skills",
+      "category": "Engineering",
+      "summary": "Production engineering skills for coding agents.",
+      "author": "Addy Osmani",
+      "licence": "MIT",
+      "href": "https://github.com/addyosmani/agent-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "mattpocock/skills",
+      "category": "Engineering",
+      "summary": "Engineering and productivity skills from a working agents directory.",
+      "author": "Matt Pocock",
+      "licence": "MIT",
+      "href": "https://github.com/mattpocock/skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "microsoft/skills",
+      "category": "Engineering",
+      "summary": "Skills and MCP servers for Microsoft SDKs.",
+      "author": "Microsoft",
+      "licence": "MIT",
+      "href": "https://github.com/microsoft/skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "google/skills",
+      "category": "Engineering",
+      "summary": "Skills for Google products and developer platforms.",
+      "author": "Google",
+      "licence": "Apache-2.0",
+      "href": "https://github.com/google/skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "crm-company-enrichment",
+      "category": "Sales and CRM",
+      "summary": "Fill a company record from public sources.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/crm-company-enrichment/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "crm-log-engagements",
+      "category": "Sales and CRM",
+      "summary": "Log an email, note or call and link it to the right records.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/crm-log-engagements/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "outbound-prospecting",
+      "category": "Sales and CRM",
+      "summary": "Find real prospects that fit your ideal customer and draft the messages. It never sends them.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/outbound-prospecting/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "prospect-map-csv",
+      "category": "Sales and CRM",
+      "summary": "Keep the prospects CSV that the conquest map reads.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/prospect-map-csv/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "stock-analyst-voice",
+      "category": "Finance",
+      "summary": "Voice of a long-term investing analyst. Needs AI Berkshire. Not financial advice.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/stock-analyst-voice/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "ai-berkshire",
+      "category": "Finance",
+      "summary": "Investment research framework by xbtlin. This folder only links to the original. Not financial advice.",
+      "author": "xbtlin",
+      "licence": "MIT",
+      "href": "https://github.com/xbtlin/ai-berkshire",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "idea-strategist",
+      "category": "Planning",
+      "summary": "Challenge a raw idea, score it, and turn it into a plan or park it.",
+      "author": "This project",
+      "licence": "MIT",
+      "href": "/skills/idea-strategist/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/brainstorming",
+      "category": "Planning",
+      "summary": "Explore the idea before any creative build.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/brainstorming/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/executing-plans",
+      "category": "Planning",
+      "summary": "Carry out a written implementation plan.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/executing-plans/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/writing-plans",
+      "category": "Planning",
+      "summary": "Write a multi-step plan before touching code.",
+      "author": "Jesse Vincent",
+      "licence": "MIT",
+      "href": "/skills/vendor/writing-plans/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/frontend-design",
+      "category": "Design",
+      "summary": "Give a new interface a distinctive visual direction.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/frontend-design/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/brand-guidelines",
+      "category": "Design",
+      "summary": "Apply Anthropic brand colours and type to an artifact.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/brand-guidelines/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/theme-factory",
+      "category": "Design",
+      "summary": "Style slides, docs, and pages with a chosen theme.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/theme-factory/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/web-artifacts-builder",
+      "category": "Design",
+      "summary": "Build a multi-component HTML artifact.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/web-artifacts-builder/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/algorithmic-art",
+      "category": "Design",
+      "summary": "Create seeded generative art with p5.js.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/algorithmic-art/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/slack-gif-creator",
+      "category": "Design",
+      "summary": "Make animated GIFs sized for Slack.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/slack-gif-creator/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "anthropics/skills canvas-design",
+      "category": "Design",
+      "summary": "Design a static visual canvas. Font notices include personal email addresses, so this edition links it.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0 skill licence; not vendored here",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "vercel-labs/agent-skills",
+      "category": "Design",
+      "summary": "Vercel skills for React, Next.js, and deployment. The repository declares no licence.",
+      "author": "Vercel Labs",
+      "licence": "No licence declared",
+      "href": "https://github.com/vercel-labs/agent-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Codex"
+      ]
+    },
+    {
+      "name": "vendor/pdf",
+      "category": "Documents",
+      "summary": "Read, split, merge, and fill PDF files.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/pdf/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "anthropics/skills docx",
+      "category": "Documents",
+      "summary": "Create and edit Word documents.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0 skill licence; linked to keep this tree smaller",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/docx",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "anthropics/skills pptx",
+      "category": "Documents",
+      "summary": "Create and edit slide decks.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0 skill licence; linked to keep this tree smaller",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/pptx",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "anthropics/skills xlsx",
+      "category": "Documents",
+      "summary": "Create and edit spreadsheets.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0 skill licence; linked to keep this tree smaller",
+      "href": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "vendor/academy-guide",
+      "category": "Learning",
+      "summary": "Point a learner to matching Claude Academy material.",
+      "author": "Anthropic",
+      "licence": "Apache-2.0",
+      "href": "/skills/vendor/academy-guide/SKILL.md",
+      "vendored": true,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "travisvn/awesome-claude-skills",
+      "category": "Lists",
+      "summary": "Curated list of Claude skills and resources. No licence declared.",
+      "author": "travisvn",
+      "licence": "No licence declared",
+      "href": "https://github.com/travisvn/awesome-claude-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "ComposioHQ/awesome-claude-skills",
+      "category": "Lists",
+      "summary": "Large curated list of Claude skills. No licence declared.",
+      "author": "Composio",
+      "licence": "No licence declared",
+      "href": "https://github.com/ComposioHQ/awesome-claude-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "BehiSecc/awesome-claude-skills",
+      "category": "Lists",
+      "summary": "Curated list of Claude skills. No licence declared.",
+      "author": "BehiSecc",
+      "licence": "No licence declared",
+      "href": "https://github.com/BehiSecc/awesome-claude-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "karanb192/awesome-claude-skills",
+      "category": "Lists",
+      "summary": "Verified list of Claude skills.",
+      "author": "karanb192",
+      "licence": "MIT",
+      "href": "https://github.com/karanb192/awesome-claude-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "VoltAgent/awesome-agent-skills",
+      "category": "Lists",
+      "summary": "Directory of agent skills from official and community sources.",
+      "author": "VoltAgent",
+      "licence": "MIT",
+      "href": "https://github.com/VoltAgent/awesome-agent-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "heilcheng/awesome-agent-skills",
+      "category": "Lists",
+      "summary": "Tutorials and directories of agent skills.",
+      "author": "heilcheng",
+      "licence": "MIT",
+      "href": "https://github.com/heilcheng/awesome-agent-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "sickn33/antigravity-awesome-skills",
+      "category": "Lists",
+      "summary": "Large library of reusable agent skills.",
+      "author": "sickn33",
+      "licence": "MIT",
+      "href": "https://github.com/sickn33/antigravity-awesome-skills",
+      "vendored": false,
+      "platforms": [
+        "Claude",
+        "Cursor",
+        "Grok Bot",
+        "Codex"
+      ]
+    },
+    {
+      "name": "hesreallyhim/awesome-claude-code",
+      "category": "Lists",
+      "summary": "Hand-picked Claude Code resources. Licence is not a standard SPDX id.",
+      "author": "hesreallyhim",
+      "licence": "NOASSERTION",
+      "href": "https://github.com/hesreallyhim/awesome-claude-code",
+      "vendored": false,
+      "platforms": [
+        "Claude"
+      ]
+    },
+    {
+      "name": "PatrickJS/awesome-cursorrules",
+      "category": "Cursor rules",
+      "summary": "Collection of Cursor rules files. A list, not a SKILL.md pack.",
+      "author": "PatrickJS",
+      "licence": "CC0-1.0",
+      "href": "https://github.com/PatrickJS/awesome-cursorrules",
+      "vendored": false,
+      "platforms": [
+        "Cursor"
+      ]
+    },
+    {
+      "name": "sanjeed5/awesome-cursor-rules-mdc",
+      "category": "Cursor rules",
+      "summary": "Curated Cursor .mdc rule files.",
+      "author": "sanjeed5",
+      "licence": "MIT",
+      "href": "https://github.com/sanjeed5/awesome-cursor-rules-mdc",
+      "vendored": false,
+      "platforms": [
+        "Cursor"
+      ]
+    },
+    {
+      "name": "grapeot/devin.cursorrules",
+      "category": "Cursor rules",
+      "summary": "Cursor and Windsurf rules aimed at longer autonomous runs.",
+      "author": "grapeot",
+      "licence": "MIT",
+      "href": "https://github.com/grapeot/devin.cursorrules",
+      "vendored": false,
+      "platforms": [
+        "Cursor"
+      ]
+    }
+  ]
+}

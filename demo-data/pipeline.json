@@ -1,0 +1,16 @@
+{
+  "stages": [
+    {"id": "lead", "label": "Lead", "deals": [
+      {"company": "Harbor Cafe", "value": "Demo", "note": "Asked for a morning delivery window"}
+    ]},
+    {"id": "proposal", "label": "Proposal", "deals": [
+      {"company": "Lumen Studio", "value": "Demo", "note": "Waiting on a sample scope"}
+    ]},
+    {"id": "active", "label": "Active", "deals": [
+      {"company": "Central Market", "value": "Demo", "note": "Weekly route is running"}
+    ]},
+    {"id": "follow", "label": "Follow-up", "deals": [
+      {"company": "Neighbourhood Library", "value": "Demo", "note": "Send the Saturday room list"}
+    ]}
+  ]
+}

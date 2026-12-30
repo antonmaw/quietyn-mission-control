@@ -1,0 +1,20 @@
+/* Only the 3D map and the 2D/3D switch. In 2D the map and the panels stay unchanged. */
+.vista-seg{position:absolute;left:10px;bottom:10px;z-index:6;display:flex;border:1px solid var(--line2);border-radius:9px;overflow:hidden;background:#0a1530dd}
+.vista-seg button{min-width:36px;height:36px;padding:0 10px;color:var(--mu);font-weight:650;font-size:12px;line-height:1}
+.vista-seg button.on{background:#17306a;color:#fff}
+.vista-seg button:hover{background:#17244a}
+.ciudad.full .vista-seg{left:max(10px,env(safe-area-inset-left));bottom:max(10px,env(safe-area-inset-bottom))}
+#mundo3d{position:absolute;inset:0;width:100%;height:100%;z-index:2;visibility:hidden;pointer-events:none}
+#mundo3d canvas{display:block;width:100%;height:100%;outline:none}
+body.vista-3d #mundo3d,body.mapa-mundo #mundo3d{visibility:visible;pointer-events:auto}
+body.vista-3d #mundo,body.mapa-mundo #mundo{visibility:hidden}
+.rotulos3d{display:none}
+body.vista-3d .rotulos3d{display:block;position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:4}
+body.vista-3d .rotulos3d .etiq{position:absolute;transform:translate(-50%,-100%);pointer-events:auto;background:#071018e6;color:#f4f7ff;border:1px solid #31486e;border-radius:6px;padding:2px 6px;font:700 10px/1.15 system-ui,sans-serif;letter-spacing:.01em;cursor:pointer;white-space:nowrap;box-shadow:0 3px 10px #0005}
+body.vista-3d .rotulos3d .etiq small{display:block;font-weight:650;font-size:9px;color:#9fb0d4}
+body.vista-3d .rotulos3d .etiq.on{border-color:#2a9a78}
+body.vista-3d .rotulos3d .etiq.on small{color:#8ee0b8}
+body.vista-3d .rotulos3d .etiq:hover,body.vista-3d .rotulos3d .etiq:focus-visible{border-color:#2fe0cf;outline:none}
+body.vista-3d .rotulos3d .nom-bot{position:absolute;transform:translate(-50%,-120%);pointer-events:auto;background:#08122ae8;border:1.5px solid var(--c,#4a86ff);color:#fff;border-radius:6px;font:700 11px/1.3 system-ui,sans-serif;padding:1px 6px;cursor:pointer}
+body.vista-3d .rotulos3d .sueno{position:absolute;transform:translate(-50%,-130%);pointer-events:none;background:#12182acc;color:#d5def2;border:1px solid #3a4e6e;border-radius:10px;padding:3px 8px;font:600 11px/1.3 system-ui,sans-serif;white-space:nowrap}
+body.vista-3d .mapa-vacio{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:#c5d2ea;padding:24px;text-align:center}

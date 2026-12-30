@@ -1,0 +1,16 @@
+{
+  "repos": [
+    {
+      "name": "dashboard-demo",
+      "private": false,
+      "description": "Sample dashboard",
+      "url": "https://example.com/panel-demo"
+    },
+    {
+      "name": "maps-demo",
+      "private": false,
+      "description": "Sample maps",
+      "url": "https://example.com/maps-demo"
+    }
+  ]
+}

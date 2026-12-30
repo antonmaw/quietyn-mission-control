@@ -1,0 +1,5 @@
+{
+  "id": "agents",
+  "name": "Agents and routines feed",
+  "reads": ["bots", "routines"]
+}

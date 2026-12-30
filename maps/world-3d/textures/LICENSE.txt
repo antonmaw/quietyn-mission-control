@@ -1,0 +1,15 @@
+Poly Haven textures, CC0 (public domain), https://polyhaven.com/license
+Served from this directory. The page does not request them from an external server.
+
+asphalt.jpg    — asphalt_02 (diff, 1k, reduced to 512)
+cobble.jpg     — cobblestone_floor_04 (diff, 1k, reduced to 512)
+sidewalk.jpg   — concrete_floor_02 (diff, 1k, reduced to 512)
+grass.jpg      — aerial_grass_rock (diff, 1k, reduced to 512)
+stucco.jpg     — painted_plaster_wall (diff, 1k, reduced to 512)
+brick.jpg      — red_brick_03 (diff, 1k, reduced to 512)
+wood.jpg       — wood_floor_deck (diff, 1k, reduced to 512)
+concrete.jpg   — concrete_wall_008 (diff, 1k, reduced to 512)
+bark.jpg       — bark_brown_02 (diff, 1k, reduced to 512)
+leaves.jpg     — forest_leaves_03 (diff, 1k, reduced to 512)
+
+The sky, water, and glass are original materials (shader or color), not third-party textures.

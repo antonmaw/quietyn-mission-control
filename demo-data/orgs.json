@@ -1,0 +1,113 @@
+{
+  "organizations": [
+    {
+      "id": "bakery",
+      "name": "Harbor Bakery",
+      "type": "bakery",
+      "summary": "Small chain of bakeries and neighbourhood shops.",
+      "building": "bakery",
+      "bots": [
+        "Bakery \u00b7 Orders",
+        "Bakery \u00b7 Kitchen",
+        "Bakery \u00b7 Shops"
+      ],
+      "routines": [
+        "Open orders",
+        "Morning bakes"
+      ],
+      "dreams": [
+        "Review kitchen waste"
+      ],
+      "usage": {
+        "l": "Weekly usage",
+        "v": "38%",
+        "s": "Harbor Bakery",
+        "bar": 38,
+        "c": "o",
+        "ic": "gauge"
+      }
+    },
+    {
+      "id": "workshop",
+      "name": "North Workshop",
+      "type": "agency",
+      "summary": "Development studio with weekly deliveries.",
+      "building": "workshop",
+      "bots": [
+        "Workshop \u00b7 Product",
+        "Workshop \u00b7 Code",
+        "Workshop \u00b7 Design",
+        "Workshop \u00b7 Delivery"
+      ],
+      "routines": [
+        "Change review",
+        "Delivery board"
+      ],
+      "dreams": [
+        "Close the panel test debt"
+      ],
+      "usage": {
+        "l": "Weekly usage",
+        "v": "61%",
+        "s": "North Workshop",
+        "bar": 61,
+        "c": "t",
+        "ic": "gauge"
+      }
+    },
+    {
+      "id": "route",
+      "name": "Clear Route",
+      "type": "logistics",
+      "summary": "Logistics port with a short delivery fleet.",
+      "building": "route",
+      "bots": [
+        "Route \u00b7 Plan",
+        "Route \u00b7 Fleet",
+        "Route \u00b7 Warehouse"
+      ],
+      "routines": [
+        "Route plan",
+        "Warehouse close"
+      ],
+      "dreams": [
+        "Adjust the morning loading window"
+      ],
+      "usage": {
+        "l": "Weekly usage",
+        "v": "44%",
+        "s": "Clear Route",
+        "bar": 44,
+        "c": "v2",
+        "ic": "gauge"
+      }
+    },
+    {
+      "id": "house",
+      "name": "Open House",
+      "type": "ngo",
+      "summary": "Neighbourhood nonprofit with programs and volunteers.",
+      "building": "house",
+      "bots": [
+        "House \u00b7 Programs",
+        "House \u00b7 Volunteers",
+        "House \u00b7 Comms"
+      ],
+      "routines": [
+        "Workshop reminder",
+        "Weekly summary"
+      ],
+      "dreams": [
+        "Prepare the Saturday room list"
+      ],
+      "usage": {
+        "l": "Weekly usage",
+        "v": "27%",
+        "s": "Open House",
+        "bar": 27,
+        "c": "o",
+        "ic": "gauge"
+      }
+    }
+  ]
+}

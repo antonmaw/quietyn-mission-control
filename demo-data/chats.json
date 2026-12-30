@@ -1,0 +1,8 @@
+{
+  "items": [
+    {"name": "Bakery floor", "last": "Orders confirmed for the morning bake", "unread": 1},
+    {"name": "Workshop desk", "last": "Release notes are ready for review", "unread": 0},
+    {"name": "Route room", "last": "Van 3 is back from the shop", "unread": 2},
+    {"name": "House circle", "last": "Saturday rooms are listed", "unread": 0}
+  ]
+}

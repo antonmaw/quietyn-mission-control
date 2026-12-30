@@ -1,0 +1,11 @@
+{
+  "live": 2,
+  "cadence": "hourly",
+  "items": [
+    {"name": "Panel polish", "status": "running", "detail": "Checking the fictional dashboard", "cadence": "hourly"},
+    {"name": "Map labels", "status": "running", "detail": "Placing demo building names", "cadence": "hourly"},
+    {"name": "Catalog pass", "status": "done", "detail": "Finished 18 min ago", "cadence": "hourly"},
+    {"name": "Theme check", "status": "done", "detail": "Finished 41 min ago", "cadence": "hourly"},
+    {"name": "Hourly heartbeat", "status": "ok", "detail": "Agents report on the hour", "cadence": "hourly"}
+  ]
+}

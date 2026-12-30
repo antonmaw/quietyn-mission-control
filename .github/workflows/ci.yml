@@ -1,0 +1,61 @@
+name: CI
+
+# The same steps as origin.ci.ts. Change both together.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python tools/lint.py
+      - run: python -m pytest -q
+      - run: python tests/smoke_boot.py
+      - run: python tools/forbidden_words.py
+        env:
+          MC_PRIVATE_HASHES: ${{ secrets.MC_PRIVATE_HASHES }}
+
+  maps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: node tests/nav.test.js
+      - run: node tests/build_phases.test.js
+      - run: node tests/sky.test.js
+      - run: node tests/city.test.js
+      - run: node tests/office.test.js
+      - run: node tests/conquest.test.js
+      - run: node tests/street.test.js
+      - run: node --check maps/street/street.js
+      - run: node --check maps/pixel-office/office_pixel.js
+      - run: node --check web/app.js
+
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -c "import tarfile, urllib.request; urllib.request.urlretrieve('https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz', 'gitleaks.tgz'); tarfile.open('gitleaks.tgz').extract('gitleaks')"
+      - run: ./gitleaks detect --source . --no-git --redact

@@ -1,0 +1,337 @@
+{
+  "list": [
+    {
+      "id": "b00",
+      "org": "shared",
+      "name": "Coordination",
+      "active": true,
+      "task": "Day dispatch",
+      "color": "#f97316",
+      "status": "work"
+    },
+    {
+      "id": "b01",
+      "org": "shared",
+      "name": "Ideas",
+      "active": false,
+      "task": "Nightly dream",
+      "color": "#f59e0b",
+      "status": "sleep"
+    },
+    {
+      "id": "b02",
+      "org": "shared",
+      "name": "Projects",
+      "active": true,
+      "task": "Milestone follow-up",
+      "color": "#14b8a6",
+      "status": "work"
+    },
+    {
+      "id": "b03",
+      "org": "shared",
+      "name": "Front desk",
+      "active": false,
+      "task": "Nightly dream",
+      "color": "#ff2d3d",
+      "status": "sleep"
+    },
+    {
+      "id": "b04",
+      "org": "bakery",
+      "name": "Bakery · Lead",
+      "active": true,
+      "task": "Large order for tomorrow",
+      "color": "#e8a04a",
+      "status": "work"
+    },
+    {
+      "id": "b05",
+      "org": "workshop",
+      "name": "Workshop · Lead",
+      "active": true,
+      "task": "Delivery priority",
+      "color": "#7eb6ff",
+      "status": "work"
+    },
+    {
+      "id": "b06",
+      "org": "route",
+      "name": "Route · Lead",
+      "active": false,
+      "task": "",
+      "color": "#6ddea0",
+      "status": "charge"
+    },
+    {
+      "id": "b07",
+      "org": "house",
+      "name": "House · Lead",
+      "active": true,
+      "task": "Volunteer shift",
+      "color": "#c9a6e8",
+      "status": "work"
+    },
+    {
+      "id": "b08",
+      "org": "bakery",
+      "name": "Bakery · Orders",
+      "active": true,
+      "task": "Confirming orders",
+      "color": "#f0a04a",
+      "status": "work"
+    },
+    {
+      "id": "b09",
+      "org": "bakery",
+      "name": "Bakery · Kitchen",
+      "active": true,
+      "task": "Afternoon bakes",
+      "color": "#d4843a",
+      "status": "work"
+    },
+    {
+      "id": "b10",
+      "org": "bakery",
+      "name": "Bakery · Shops",
+      "active": false,
+      "task": "",
+      "color": "#c46a28",
+      "status": "charge"
+    },
+    {
+      "id": "b11",
+      "org": "workshop",
+      "name": "Workshop · Product",
+      "active": true,
+      "task": "Closing the scope",
+      "color": "#4a86ff",
+      "status": "work"
+    },
+    {
+      "id": "b12",
+      "org": "workshop",
+      "name": "Workshop · Code",
+      "active": true,
+      "task": "Panel patch",
+      "color": "#1d8cf8",
+      "status": "work"
+    },
+    {
+      "id": "b13",
+      "org": "workshop",
+      "name": "Workshop · Design",
+      "active": false,
+      "task": "",
+      "color": "#8b5cf6",
+      "status": "charge"
+    },
+    {
+      "id": "b14",
+      "org": "workshop",
+      "name": "Workshop · Delivery",
+      "active": true,
+      "task": "Release notes",
+      "color": "#22c55e",
+      "status": "work"
+    },
+    {
+      "id": "b15",
+      "org": "workshop",
+      "name": "Workshop · Support",
+      "active": false,
+      "task": "",
+      "color": "#7b8494",
+      "status": "charge"
+    },
+    {
+      "id": "b16",
+      "org": "workshop",
+      "name": "Workshop · Docs",
+      "active": false,
+      "task": "",
+      "color": "#a16236",
+      "status": "charge"
+    },
+    {
+      "id": "b17",
+      "org": "route",
+      "name": "Route · Plan",
+      "active": true,
+      "task": "Morning routes",
+      "color": "#2fd6b4",
+      "status": "work"
+    },
+    {
+      "id": "b18",
+      "org": "route",
+      "name": "Route · Fleet",
+      "active": true,
+      "task": "Van 3 in the shop",
+      "color": "#14b8a6",
+      "status": "work"
+    },
+    {
+      "id": "b19",
+      "org": "route",
+      "name": "Route · Warehouse",
+      "active": false,
+      "task": "",
+      "color": "#3d8a72",
+      "status": "charge"
+    },
+    {
+      "id": "b20",
+      "org": "route",
+      "name": "Route · Clients",
+      "active": true,
+      "task": "Delay notice",
+      "color": "#f5c534",
+      "status": "work"
+    },
+    {
+      "id": "b21",
+      "org": "route",
+      "name": "Route · Shifts",
+      "active": false,
+      "task": "",
+      "color": "#8da0c6",
+      "status": "charge"
+    },
+    {
+      "id": "b22",
+      "org": "house",
+      "name": "House · Programs",
+      "active": true,
+      "task": "Thursday workshop",
+      "color": "#a077ff",
+      "status": "work"
+    },
+    {
+      "id": "b23",
+      "org": "house",
+      "name": "House · Volunteers",
+      "active": false,
+      "task": "",
+      "color": "#ee4fcb",
+      "status": "charge"
+    },
+    {
+      "id": "b24",
+      "org": "house",
+      "name": "House · Comms",
+      "active": true,
+      "task": "Weekly bulletin",
+      "color": "#ff7fb0",
+      "status": "work"
+    },
+    {
+      "id": "b25",
+      "org": "house",
+      "name": "House · Systems",
+      "active": false,
+      "task": "",
+      "color": "#2fd3f2",
+      "status": "charge"
+    },
+    {
+      "id": "b26",
+      "org": "shared",
+      "name": "Ideas · Intake",
+      "active": false,
+      "task": "",
+      "color": "#f97316",
+      "status": "charge"
+    },
+    {
+      "id": "b27",
+      "org": "shared",
+      "name": "Ideas · Delivery",
+      "active": true,
+      "task": "Idea card",
+      "color": "#22c55e",
+      "status": "work"
+    },
+    {
+      "id": "b28",
+      "org": "shared",
+      "name": "Build · Flows",
+      "active": true,
+      "task": "Map of a change",
+      "color": "#1d8cf8",
+      "status": "work"
+    },
+    {
+      "id": "b29",
+      "org": "shared",
+      "name": "Build · Review",
+      "active": true,
+      "task": "Checklist for a change",
+      "color": "#f97316",
+      "status": "work"
+    },
+    {
+      "id": "b30",
+      "org": "shared",
+      "name": "Build · Map",
+      "active": false,
+      "task": "",
+      "color": "#ff2d3d",
+      "status": "charge"
+    },
+    {
+      "id": "b31",
+      "org": "shared",
+      "name": "Build · Code",
+      "active": true,
+      "task": "Boot check",
+      "color": "#ff2d3d",
+      "status": "work"
+    },
+    {
+      "id": "b32",
+      "org": "shared",
+      "name": "Ops · Shift",
+      "active": true,
+      "task": "Notice board",
+      "color": "#8b5cf6",
+      "status": "work"
+    },
+    {
+      "id": "b33",
+      "org": "shared",
+      "name": "Ops · Alerts",
+      "active": false,
+      "task": "",
+      "color": "#7b8494",
+      "status": "charge"
+    }
+  ],
+  "floors": {
+    "bakery:0": [
+      "Bakery · Orders",
+      "Bakery · Kitchen",
+      "Bakery · Shops"
+    ],
+    "workshop:0": [
+      "Workshop · Product",
+      "Workshop · Code",
+      "Workshop · Design"
+    ],
+    "route:0": [
+      "Route · Plan",
+      "Route · Fleet",
+      "Route · Warehouse"
+    ],
+    "house:0": [
+      "House · Programs",
+      "House · Volunteers",
+      "House · Comms"
+    ],
+    "hq:0": [
+      "Coordination",
+      "Projects",
+      "Front desk"
+    ]
+  }
+}

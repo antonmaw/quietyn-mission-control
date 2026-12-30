@@ -1,0 +1,94 @@
+{
+  "presets": [
+    {
+      "id": "bakery",
+      "org_type": "bakery",
+      "theme": "harbor",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "routines",
+        "dreams",
+        "todo"
+      ],
+      "icon": "bakery"
+    },
+    {
+      "id": "agency",
+      "org_type": "agency",
+      "theme": "night",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "repos",
+        "ideas",
+        "todo",
+        "skills"
+      ],
+      "icon": "agency"
+    },
+    {
+      "id": "logistics",
+      "org_type": "logistics",
+      "theme": "day",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "routines",
+        "alerts",
+        "usage"
+      ],
+      "icon": "logistics"
+    },
+    {
+      "id": "ngo",
+      "org_type": "ngo",
+      "theme": "night",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "contacts",
+        "waiting",
+        "dreams"
+      ],
+      "icon": "ngo"
+    },
+    {
+      "id": "founder",
+      "org_type": "founder",
+      "theme": "day",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "usage",
+        "ideas",
+        "todo",
+        "dreams",
+        "skills"
+      ],
+      "icon": "founder"
+    },
+    {
+      "id": "custom",
+      "org_type": "custom",
+      "theme": "night",
+      "map": "pixel-office",
+      "panels": [
+        "bots",
+        "usage",
+        "routines",
+        "waiting",
+        "done",
+        "parked",
+        "contacts",
+        "repos",
+        "dreams",
+        "skills",
+        "alerts",
+        "todo",
+        "ideas"
+      ],
+      "icon": "custom"
+    }
+  ]
+}

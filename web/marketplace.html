@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quietyn Mission Control · marketplace</title>
+  <link rel="icon" href="/themes/logo.svg">
+  <link rel="stylesheet" href="/themes/night.css" id="temaCss">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="setup-page">
+  <header class="top">
+    <div class="marca">
+      <img src="/themes/logo.svg" alt="" width="28" height="28">
+      <h1 data-i18n="title">Quietyn Mission Control</h1>
+    </div>
+    <div class="acciones">
+      <div class="seg" id="idiomaSeg" role="group" aria-label="Language">
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="setup" href="/onboarding.html" data-i18n="setup">Setup</a>
+      <a class="setup" href="/" data-i18n="backDashboard">Dashboard</a>
+    </div>
+  </header>
+  <main class="market-shell">
+    <h2 data-i18n="marketplaceTitle">Skills marketplace</h2>
+    <p class="muted" data-i18n="marketplaceLead">Local catalog.</p>
+    <div class="market-filters">
+      <label class="field"><span data-i18n="filterSearch">Search</span><input id="q" type="search"></label>
+      <label class="field"><span data-i18n="filterCategory">Category</span><select id="category"></select></label>
+      <label class="field"><span data-i18n="filterPlatform">Platform</span><select id="platform"></select></label>
+    </div>
+    <p class="muted" id="count"></p>
+    <div class="market-grid" id="grid"></div>
+  </main>
+  <script src="/marketplace.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+[
+  {
+    "title": "Confirm the large Saturday order",
+    "detail": "Bakery · Orders",
+    "bot": "Bakery · Orders"
+  },
+  {
+    "title": "Choose the delivery date",
+    "detail": "Workshop · Product",
+    "bot": "Workshop · Product"
+  },
+  {
+    "title": "Approve the downtown route change",
+    "detail": "Route · Plan",
+    "bot": "Route · Plan"
+  }
+]

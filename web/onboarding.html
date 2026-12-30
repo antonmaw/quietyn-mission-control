@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quietyn Mission Control · setup</title>
+  <link rel="icon" href="/themes/logo.svg">
+  <link rel="stylesheet" href="/themes/night.css" id="temaCss">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="setup-page">
+  <header class="top">
+    <div class="marca">
+      <img src="/themes/logo.svg" alt="" width="28" height="28">
+      <h1 data-i18n="title">Quietyn Mission Control</h1>
+    </div>
+    <div class="acciones">
+      <div class="seg" id="idiomaSeg" role="group" aria-label="Language">
+        <button type="button" data-lang="es">ES</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+      <a class="setup" href="/" data-i18n="backDashboard">Dashboard</a>
+    </div>
+  </header>
+  <main class="setup-shell">
+    <section class="setup-card">
+      <h2 data-i18n="onboardingTitle">First-run setup</h2>
+      <p class="muted" data-i18n="onboardingLead">Pick a starting preset.</p>
+      <form id="setup">
+        <fieldset>
+          <legend data-i18n="presetTitle">Starting preset</legend>
+          <div class="preset-grid" id="presets"></div>
+          <input type="hidden" name="org_type" id="orgType" value="custom">
+        </fieldset>
+        <label class="field"><span data-i18n="orgName">Organization name</span><input name="org_name" value="Example Harbor" required></label>
+        <fieldset id="location">
+          <legend data-i18n="placeTitle">Where are you?</legend>
+          <p class="muted" data-i18n="placeLead">The windows show your real sky and your weather, and the maps follow your day and night.</p>
+          <div class="place-row">
+            <label class="field"><span data-i18n="placeLabel">Your city or address</span><input id="placeQuery" autocomplete="off" maxlength="200" data-i18n-placeholder="placeExample" placeholder="Lisbon, or 12 Harbour Street, Lisbon"></label>
+            <button type="button" id="placeFind" data-i18n="placeFind">Find it</button>
+          </div>
+          <p class="muted" id="placeStatus" role="status"></p>
+          <div class="place-results" id="placeResults"></div>
+          <details id="placeManual">
+            <summary data-i18n="placeManual">Enter the coordinates yourself</summary>
+            <div class="place-manual">
+              <label class="field"><span data-i18n="placeLat">Latitude</span><input id="placeLat" inputmode="decimal" placeholder="38.72"></label>
+              <label class="field"><span data-i18n="placeLon">Longitude</span><input id="placeLon" inputmode="decimal" placeholder="-9.14"></label>
+              <label class="field"><span data-i18n="placeName">Name to show</span><input id="placeName" maxlength="80"></label>
+              <label class="field"><span data-i18n="placeZone">Time zone</span><input id="placeZone" maxlength="64"></label>
+            </div>
+          </details>
+          <p class="muted"><small data-i18n="placePrivacy">The text goes to Open-Meteo (cities) or OpenStreetMap (addresses) when you press the button. Only the city name, rounded coordinates and time zone are saved, on this computer.</small> <small>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> · <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a></small></p>
+        </fieldset>
+        <div class="choice-grid">
+          <label class="field"><span data-i18n="theme">Theme</span>
+            <select name="theme" id="theme">
+              <option value="night">Night</option>
+              <option value="day">Day</option>
+              <option value="harbor">Harbor</option>
+            </select>
+          </label>
+            <label class="field"><span data-i18n="map">Map</span>
+            <select name="map" id="map">
+              <option value="pixel-office">pixel-office</option>
+              <option value="city-build">city-build</option>
+              <option value="world-3d">world-3d</option>
+              <option value="conquest">conquest</option>
+              <option value="legacy" hidden disabled>legacy</option>
+            </select>
+          </label>
+        </div>
+        <fieldset>
+          <legend data-i18n="panels">Panels</legend>
+          <div class="check-list" id="panelList"></div>
+        </fieldset>
+        <fieldset>
+          <legend data-i18n="sources">Data sources</legend>
+          <div class="check-list" id="sourceList"></div>
+        </fieldset>
+        <label class="field" id="tokenField" hidden><span data-i18n="reportToken">Report token</span><input name="report_token" type="password" autocomplete="off"></label>
+        <button type="submit" data-i18n="save">Save and open</button>
+        <p id="estado" class="muted"></p>
+      </form>
+    </section>
+    <aside class="setup-preview" id="preview">
+      <h2 data-i18n="previewTitle">Live preview</h2>
+      <p class="muted" data-i18n="previewHint">The selected theme and map.</p>
+      <div class="preview-swatch" id="swatch"></div>
+      <img id="previewMap" alt="">
+      <p id="previewCaption" class="muted"></p>
+    </aside>
+  </main>
+  <script src="/onboarding.js"></script>
+</body>
+</html>

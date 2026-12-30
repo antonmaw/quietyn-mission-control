@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "uptime": "2h 14m",
+  "checks": [
+    {"name": "Dashboard", "status": "ok"},
+    {"name": "Demo data", "status": "ok"},
+    {"name": "Report token", "status": "ok"},
+    {"name": "Map assets", "status": "ok"}
+  ]
+}

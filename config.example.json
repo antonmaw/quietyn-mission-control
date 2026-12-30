@@ -1,0 +1,58 @@
+{
+  "host": "127.0.0.1",
+  "port": 8787,
+  "timezone": "Europe/Madrid",
+  "locale": "en",
+  "theme": "night",
+  "map": "pixel-office",
+  "owner_color": "",
+  "org_name": "Example Harbor",
+  "org_type": "custom",
+  "data_dir": "data",
+  "demo_dir": "demo-data",
+  "web_dir": "web",
+  "setup_complete": false,
+  "panels": [
+    "links",
+    "projects",
+    "usage",
+    "routines",
+    "bots",
+    "alerts",
+    "agents",
+    "waiting",
+    "done",
+    "parked",
+    "repos",
+    "pipeline",
+    "social",
+    "journal",
+    "automations",
+    "chats",
+    "watcher",
+    "contacts",
+    "dreams",
+    "skills",
+    "todo",
+    "ideas"
+  ],
+  "location": {
+    "name": "Example Harbor",
+    "lat": 40.4168,
+    "lon": -3.7038
+  },
+  "connectors": {
+    "routines_json": "",
+    "crm_json": "",
+    "csv": "",
+    "prospects_csv": "",
+    "dreams_dir": "",
+    "agents_json": "",
+    "github_repos": "",
+    "github_token_env": "GITHUB_TOKEN"
+  },
+  "weather": {
+    "enabled": true,
+    "provider": "open-meteo"
+  }
+}

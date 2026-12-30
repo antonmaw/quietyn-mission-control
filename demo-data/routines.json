@@ -1,0 +1,65 @@
+[
+  {
+    "name": "Open orders",
+    "time": "07:30",
+    "org": "bakery",
+    "bot": "Bakery · Orders",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Change review",
+    "time": "10:00",
+    "org": "workshop",
+    "bot": "Workshop · Code",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Route plan",
+    "time": "06:45",
+    "org": "route",
+    "bot": "Route · Plan",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Workshop reminder",
+    "time": "09:15",
+    "org": "house",
+    "bot": "House · Programs",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Day close",
+    "time": "18:00",
+    "org": "shared",
+    "bot": "Coordination",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Hourly status",
+    "time": "08:00",
+    "org": "shared",
+    "bot": "Coordination",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Hourly status",
+    "time": "09:00",
+    "org": "shared",
+    "bot": "Coordination",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Hourly status",
+    "time": "10:00",
+    "org": "shared",
+    "bot": "Coordination",
+    "cadence": "hourly"
+  },
+  {
+    "name": "Hourly status",
+    "time": "11:00",
+    "org": "shared",
+    "bot": "Coordination",
+    "cadence": "hourly"
+  }
+]

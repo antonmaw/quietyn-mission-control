@@ -1,0 +1,7 @@
+{
+  "id": "todo",
+  "source": "todo",
+  "slot": "main",
+  "title": "To do",
+  "kind": "card"
+}

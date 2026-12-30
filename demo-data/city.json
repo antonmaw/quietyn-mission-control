@@ -1,0 +1,603 @@
+{
+  "location": {
+    "city": "Example Harbor",
+    "lat": 40.4168,
+    "lon": -3.7038,
+    "timezone": "Europe/Madrid"
+  },
+  "buildings": [
+    {
+      "id": "hq",
+      "name": "Shared hall",
+      "status": "running",
+      "door": "A",
+      "label": [
+        640,
+        390
+      ],
+      "poly": [
+        [
+          [
+            560,
+            300
+          ],
+          [
+            720,
+            300
+          ],
+          [
+            720,
+            430
+          ],
+          [
+            560,
+            430
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Office",
+          "room": "office"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-08-03"
+        },
+        {
+          "label": "Structure",
+          "done": "2026-08-24"
+        },
+        {
+          "label": "Front desk",
+          "done": "2026-09-14"
+        },
+        {
+          "label": "Roof garden",
+          "done": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "id": "bakery",
+      "name": "Harbor Bakery",
+      "status": "running",
+      "door": "H",
+      "label": [
+        280,
+        250
+      ],
+      "poly": [
+        [
+          [
+            180,
+            180
+          ],
+          [
+            380,
+            180
+          ],
+          [
+            380,
+            300
+          ],
+          [
+            180,
+            300
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Kitchen",
+          "room": "office"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-09-07"
+        },
+        {
+          "label": "Shop floor",
+          "done": "2026-09-28"
+        },
+        {
+          "label": "Cold room",
+          "done": "2026-10-19"
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "name": "North Workshop",
+      "status": "running",
+      "door": "T",
+      "label": [
+        980,
+        250
+      ],
+      "poly": [
+        [
+          [
+            880,
+            170
+          ],
+          [
+            1100,
+            170
+          ],
+          [
+            1100,
+            310
+          ],
+          [
+            880,
+            310
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 2 · Workshop",
+          "room": "dev"
+        },
+        {
+          "label": "Floor 1 · Front desk",
+          "room": "office"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-07-13"
+        },
+        {
+          "label": "Ground floor",
+          "done": "2026-08-03"
+        },
+        {
+          "label": "Studio",
+          "done": "2026-08-31"
+        },
+        {
+          "label": "Test lab",
+          "done": "2026-10-12"
+        },
+        {
+          "label": "Terrace",
+          "done": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "id": "route",
+      "name": "Clear Route",
+      "status": "construction",
+      "door": "Route",
+      "label": [
+        300,
+        520
+      ],
+      "poly": [
+        [
+          [
+            190,
+            450
+          ],
+          [
+            410,
+            450
+          ],
+          [
+            410,
+            580
+          ],
+          [
+            190,
+            580
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Warehouse",
+          "room": "site"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-10-01"
+        },
+        {
+          "label": "Loading bay",
+          "done": "2026-10-20"
+        },
+        {
+          "label": "Fleet office",
+          "done": "2026-11-12"
+        },
+        {
+          "label": "Dispatch room",
+          "done": "2026-12-14"
+        },
+        {
+          "label": "Drivers' lounge",
+          "done": null
+        },
+        {
+          "label": "Roof",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "house",
+      "name": "Open House",
+      "status": "construction",
+      "door": "C",
+      "label": [
+        980,
+        520
+      ],
+      "poly": [
+        [
+          [
+            870,
+            450
+          ],
+          [
+            1100,
+            450
+          ],
+          [
+            1100,
+            590
+          ],
+          [
+            870,
+            590
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Room",
+          "room": "meeting"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-11-05"
+        },
+        {
+          "label": "Meeting room",
+          "done": "2026-12-10"
+        },
+        {
+          "label": "Kitchen",
+          "done": null
+        },
+        {
+          "label": "Library corner",
+          "done": null
+        },
+        {
+          "label": "Roof",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "site",
+      "name": "New kitchen",
+      "status": "construction",
+      "door": "O",
+      "label": [
+        640,
+        250
+      ],
+      "poly": [
+        [
+          [
+            560,
+            190
+          ],
+          [
+            720,
+            190
+          ],
+          [
+            720,
+            310
+          ],
+          [
+            560,
+            310
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Site",
+          "room": "site"
+        }
+      ],
+      "site": {
+        "cx": 640,
+        "cy": 250,
+        "w": 70,
+        "h": 36,
+        "height": 16,
+        "plot": [
+          [
+            560,
+            190
+          ],
+          [
+            720,
+            190
+          ],
+          [
+            720,
+            310
+          ],
+          [
+            560,
+            310
+          ]
+        ]
+      },
+      "milestones": [
+        {
+          "label": "Plot",
+          "done": "2026-11-02"
+        },
+        {
+          "label": "Foundations",
+          "done": "2026-11-08"
+        },
+        {
+          "label": "Structure",
+          "done": "2026-11-16"
+        },
+        {
+          "label": "Facade",
+          "done": "2026-11-24"
+        },
+        {
+          "label": "Roof",
+          "done": "2026-12-02"
+        },
+        {
+          "label": "Services",
+          "done": null
+        },
+        {
+          "label": "Finishes",
+          "done": null
+        },
+        {
+          "label": "Ovens",
+          "done": null
+        },
+        {
+          "label": "Opening",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "library",
+      "name": "Boat library",
+      "status": "construction",
+      "door": "B",
+      "label": [
+        120,
+        390
+      ],
+      "poly": [
+        [
+          [
+            40,
+            330
+          ],
+          [
+            200,
+            330
+          ],
+          [
+            200,
+            450
+          ],
+          [
+            40,
+            450
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Site",
+          "room": "site"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": "2026-12-18"
+        },
+        {
+          "label": "Reading room",
+          "done": null
+        },
+        {
+          "label": "Archive",
+          "done": null
+        },
+        {
+          "label": "Roof",
+          "done": null
+        }
+      ]
+    },
+    {
+      "id": "market",
+      "name": "Fish market",
+      "status": "construction",
+      "door": "K",
+      "label": [
+        1160,
+        390
+      ],
+      "poly": [
+        [
+          [
+            1080,
+            330
+          ],
+          [
+            1240,
+            330
+          ],
+          [
+            1240,
+            450
+          ],
+          [
+            1080,
+            450
+          ]
+        ]
+      ],
+      "floors": [
+        {
+          "label": "Floor 1 · Site",
+          "room": "site"
+        }
+      ],
+      "milestones": [
+        {
+          "label": "Foundations",
+          "done": null
+        },
+        {
+          "label": "Stalls",
+          "done": null
+        },
+        {
+          "label": "Cold store",
+          "done": null
+        },
+        {
+          "label": "Roof",
+          "done": null
+        },
+        {
+          "label": "Opening",
+          "done": null
+        }
+      ]
+    }
+  ],
+  "nodes": {
+    "A": [
+      640,
+      450
+    ],
+    "H": [
+      280,
+      320
+    ],
+    "T": [
+      980,
+      330
+    ],
+    "C": [
+      980,
+      610
+    ],
+    "O": [
+      640,
+      330
+    ],
+    "R": [
+      480,
+      400
+    ],
+    "U": [
+      800,
+      400
+    ],
+    "M": [
+      640,
+      400
+    ],
+    "Route": [
+      300,
+      600
+    ],
+    "B": [
+      120,
+      460
+    ],
+    "K": [
+      1160,
+      460
+    ]
+  },
+  "edges": [
+    [
+      "H",
+      "R"
+    ],
+    [
+      "R",
+      "M"
+    ],
+    [
+      "M",
+      "U"
+    ],
+    [
+      "U",
+      "T"
+    ],
+    [
+      "M",
+      "A"
+    ],
+    [
+      "A",
+      "Route"
+    ],
+    [
+      "A",
+      "C"
+    ],
+    [
+      "M",
+      "O"
+    ],
+    [
+      "B",
+      "R"
+    ],
+    [
+      "K",
+      "U"
+    ]
+  ],
+  "rooms": {
+    "office": "office",
+    "dev": "dev",
+    "meeting": "meeting",
+    "site": "site",
+    "ideas": "ideas",
+    "boss": "boss"
+  }
+}

@@ -1,0 +1,4 @@
+# A checkout on Windows must keep these bytes, or the installer checksums and the container script fail.
+*.sh text eol=lf
+*.ps1 text eol=lf
+*.sha256 text eol=lf

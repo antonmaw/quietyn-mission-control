@@ -1,0 +1,7 @@
+{
+  "id": "projects",
+  "source": "projects",
+  "slot": "chips",
+  "title": "Projects",
+  "kind": "card"
+}

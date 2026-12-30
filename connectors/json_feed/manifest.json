@@ -1,0 +1,5 @@
+{
+  "id": "json_feed",
+  "name": "Generic JSON or webhook feed",
+  "reads": ["routines", "contacts", "agents"]
+}

@@ -1,0 +1,7 @@
+{
+  "id": "chats",
+  "source": "chats",
+  "slot": "bottom",
+  "title": "Group chats",
+  "kind": "card"
+}

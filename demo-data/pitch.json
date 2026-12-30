@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "prospects": {
+  "P0001": {
+   "script": "Your regulars already know what they want. Let them order it on the way and pick it up without the queue. We set up the page and the loyalty card, and your team keeps using the same till.",
+   "pains": "Morning queues that lose people who are in a hurry.\n\"We tried an app and nobody used it.\" This is a page, with nothing to install.\n\"We have no time.\" The menu is loaded for you.",
+   "study": "Small roasters earn more from bags of beans than from cups. Hudson & Pike sells both, but the beans appear only on a shelf by the door.",
+   "ice_breakers": [
+    "Which roast sells out first on a Saturday?",
+    "How many people leave when the queue reaches the door?",
+    "Who answers the phone while you are roasting?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0002": {
+   "script": "Readers ask you what to read next. A small catalogue with your picks lets them ask at midnight too.",
+   "pains": "Stock changes every day.\n\"Big stores are cheaper.\" They do not have your picks.",
+   "study": "Independent bookshops do well with events and staff recommendations. Neither is on the current page.",
+   "ice_breakers": [
+    "Which book do you recommend most this month?",
+    "Do people call to ask if you have a title?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0003": {
+   "script": "Friday tables are full and Tuesday tables are not. A booking page shows both, and lets people choose Tuesday.",
+   "pains": "No-shows on busy nights.\n\"We take bookings by phone.\" The page works while the phone is busy.",
+   "study": "The menu changes with the season, and the photos online are from another year.",
+   "ice_breakers": [
+    "What is on the ladle this week?",
+    "Which night would you like to fill?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0004": {
+   "script": "Your patients forget appointments, not teeth. A reminder the day before keeps the chair full.",
+   "pains": "Empty chairs after late cancellations.\n\"We already call them.\" That is an hour a day.",
+   "study": "Dental clinics lose the most time on the first visit of the morning.",
+   "ice_breakers": [
+    "How many patients missed their visit last week?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0005": {
+   "script": "Families want one place to book for everybody. We make that page and connect it to your calendar.",
+   "pains": "Long calls at nine in the morning.\nPrivacy: the page stores only what the calendar needs.",
+   "study": "Family clinics get most of their calls in the first hour.",
+   "ice_breakers": [
+    "What time does the phone stop ringing?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0008": {
+   "script": "Pet owners write at night, when the pet is ill. Give them a page that says what to do and when you open.",
+   "pains": "Night messages on personal phones.\n\"Every case is different.\" The page only sorts urgent from not urgent.",
+   "study": "Vets with online booking get more check-ups and fewer emergencies.",
+   "ice_breakers": [
+    "Who was your most famous patient?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  },
+  "P0017": {
+   "script": "Drivers want to know one thing: is it ready? A status page answers without a call.",
+   "pains": "Calls that stop the work.\n\"Our customers prefer to talk.\" They still can.",
+   "study": "Garages with written quotes get fewer arguments at the till.",
+   "ice_breakers": [
+    "How many calls a day ask if the car is ready?"
+   ],
+   "author": "Workshop · Copy",
+   "updated_at": "2026-12-12"
+  }
+ }
+}

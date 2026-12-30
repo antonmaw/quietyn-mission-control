@@ -1,0 +1,7 @@
+{
+  "id": "watcher",
+  "source": "watcher",
+  "slot": "bottom",
+  "title": "Watcher / service status",
+  "kind": "card"
+}

@@ -1,0 +1,12 @@
+services:
+  mission-control:
+    build: .
+    ports:
+      - "127.0.0.1:${MC_PORT:-8787}:8787"
+    volumes:
+      - ./data:/app/data
+    environment:
+      MC_HOST: "0.0.0.0"
+      MC_PORT: "8787"
+      MC_DEMO: "1"
+      MC_REPORT_TOKEN: "${MC_REPORT_TOKEN:-}"

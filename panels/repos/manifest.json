@@ -1,0 +1,7 @@
+{
+  "id": "repos",
+  "source": "repos",
+  "slot": "main",
+  "title": "GitHub repos",
+  "kind": "card"
+}

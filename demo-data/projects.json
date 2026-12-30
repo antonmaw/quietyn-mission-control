@@ -1,0 +1,8 @@
+{
+  "projects": [
+    {"name": "Harbor site", "status": "live"},
+    {"name": "Workshop board", "status": "review"},
+    {"name": "Route desk", "status": "live"},
+    {"name": "House notes", "status": "idle"}
+  ]
+}

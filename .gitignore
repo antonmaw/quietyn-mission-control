@@ -1,0 +1,20 @@
+data/
+config.json
+.env
+.env.*
+!.env.example
+logs/
+*.log
+*.pid
+__pycache__/
+*.py[cod]
+*.bak*
+.pytest_cache/
+node_modules/
+.secrets/
+dist/
+static-demo/
+.DS_Store
+
+# Private nightly dreams
+/dreams/

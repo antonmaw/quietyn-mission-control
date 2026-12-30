@@ -1,0 +1,7 @@
+{
+  "id": "usage",
+  "source": "usage",
+  "slot": "kpi",
+  "title": "Weekly usage",
+  "kind": "card"
+}

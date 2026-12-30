@@ -1,0 +1,88 @@
+#conquestVista { container-type: size; --owner: var(--accent); --siege: var(--accent-2); --lost: #c2454f; display: none; overflow: hidden; background: color-mix(in srgb, var(--accent-2) 14%, var(--bg)); }
+body.mapa-conquista #conquestVista { display: grid; grid-template-rows: auto minmax(0, 1fr) auto auto; }
+.cq-stage { position: relative; min-height: 0; overflow: hidden; }
+.cq-map { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: none; cursor: grab; user-select: none; }
+.cq-map.dragging { cursor: grabbing; }
+.cq-wave { fill: none; stroke: var(--accent-2); stroke-opacity: .16; stroke-width: 1.4; }
+.cq-shallows { fill: none; stroke: var(--accent-2); stroke-opacity: .13; stroke-width: 26; }
+.cq-land { fill: var(--card); }
+.cq-shore { fill: none; stroke: color-mix(in srgb, var(--text) 55%, var(--bg)); stroke-width: 2.4; vector-effect: non-scaling-stroke; pointer-events: none; }
+.cq-siege-base { fill: color-mix(in srgb, var(--siege) 16%, var(--card)); }
+.cq-siege-line { fill: color-mix(in srgb, var(--siege) 46%, var(--card)); }
+.cq-lost-base { fill: color-mix(in srgb, var(--lost) 26%, var(--bg-2)); }
+.cq-lost-line { fill: none; stroke: var(--lost); stroke-opacity: .5; stroke-width: 1.4; }
+.cq-area { stroke: color-mix(in srgb, var(--text) 30%, var(--bg)); stroke-width: 1.4; vector-effect: non-scaling-stroke; cursor: pointer; outline: none; transition: opacity .15s; }
+.cq-area.cq-pending { fill: color-mix(in srgb, var(--muted) 20%, var(--card)); }
+.cq-area.cq-visited { fill: url(#cqVisited); }
+.cq-area.cq-interested { fill: url(#cqInterested); }
+.cq-area.cq-not_interested { fill: url(#cqLost); }
+.cq-area.cq-client { fill: var(--owner); fill-opacity: .82; }
+.cq-area:hover { filter: brightness(1.18); }
+.cq-area:focus-visible, .cq-area.on { stroke: var(--text); stroke-width: 4; }
+.cq-area.dim, .cq-mark.dim { opacity: .16; }
+.cq-mark { pointer-events: none; }
+.cq-dot { fill: none; stroke: var(--muted); stroke-width: 2; stroke-dasharray: 3 2.4; }
+.cq-tent { fill: var(--bg-2); stroke: var(--siege); stroke-width: 2; stroke-linejoin: round; }
+.cq-ring { fill: none; stroke: var(--siege); stroke-width: 1.8; stroke-dasharray: 5 4; }
+.cq-swords { fill: none; stroke: var(--lost); stroke-width: 2.8; stroke-linecap: round; }
+.cq-pole { stroke: var(--text); stroke-width: 2.2; stroke-linecap: round; }
+.cq-flag { fill: var(--owner); stroke: var(--bg); stroke-width: 1.6; stroke-linejoin: round; paint-order: stroke; }
+.cq-mark.cq-client .cq-flag { stroke: var(--text); }
+.cq-name { fill: var(--text); stroke: var(--bg-2); stroke-width: 3.4px; stroke-linejoin: round; paint-order: stroke; text-anchor: middle; font-weight: 650; }
+.cq-cards { margin: 10px 10px 6px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px; }
+.cq-card { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 7px; align-items: center; text-align: left; padding: 6px 9px; background: color-mix(in srgb, var(--card) 93%, transparent); cursor: pointer; }
+.cq-card b { font-size: 20px; line-height: 1; }
+.cq-card span { font-size: 12px; font-weight: 650; min-width: 0; }
+.cq-card small { display: block; color: var(--muted); font-weight: 500; font-size: 11px; }
+.cq-card i, .cq-key { width: 11px; height: 26px; border-radius: 3px; border: 1px solid var(--line); background: color-mix(in srgb, var(--muted) 32%, var(--card)); }
+.cq-card.cq-visited i, .cq-key.cq-visited { background: repeating-linear-gradient(45deg, var(--siege) 0 2px, transparent 2px 6px); }
+.cq-card.cq-interested i, .cq-key.cq-interested { background: repeating-linear-gradient(45deg, var(--siege) 0 4px, transparent 4px 6px); }
+.cq-card.cq-not_interested i, .cq-key.cq-not_interested { background: var(--lost); }
+.cq-card.cq-client i, .cq-key.cq-client { background: var(--owner); }
+.cq-card.on { border-color: var(--text); box-shadow: inset 0 0 0 1px var(--text); }
+.cq-bar { justify-self: start; margin: 6px 10px 10px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 6px 9px; border: 1px solid var(--line); border-radius: 10px; background: color-mix(in srgb, var(--card) 93%, transparent); font-size: 12px; }
+.cq-bar button { cursor: pointer; }
+.cq-share { width: 90px; height: 7px; border-radius: 9px; overflow: hidden; background: color-mix(in srgb, var(--muted) 30%, var(--card)); }
+.cq-share i { display: block; height: 100%; background: var(--owner); }
+.cq-demo { color: var(--accent); font-weight: 700; }
+.cq-notice { margin: 6px 10px 0; max-height: 110px; overflow: auto; padding: 6px 10px; border: 1px solid var(--lost); border-radius: 10px; background: var(--card); font-size: 12px; }
+.cq-notice p { margin: 0; }
+.cq-notice ul { margin: 6px 0; padding-left: 18px; }
+.cq-notice summary { cursor: pointer; }
+.cq-detail, .cq-list { position: absolute; top: 0; bottom: 0; width: min(310px, calc(100% - 20px)); overflow: auto; padding: 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--card); box-shadow: 0 10px 30px #0006; font-size: 13px; }
+.cq-detail { right: 10px; z-index: 2; bottom: auto; max-height: 100%; }
+.cq-list { left: 10px; }
+.cq-detail header, .cq-list header { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.cq-detail header button, .cq-list header button { cursor: pointer; line-height: 1; padding: 4px 9px; }
+.cq-detail h3 { margin: 8px 0 2px; font-size: 18px; }
+.cq-detail p { margin: 0 0 8px; }
+.cq-detail dl { display: grid; gap: 7px; margin: 0; }
+.cq-detail dt { color: var(--muted); font-size: 11px; }
+.cq-detail dd { margin: 0; overflow-wrap: anywhere; }
+.cq-badge { font-style: normal; font-weight: 700; font-size: 11px; border-radius: 99px; padding: 2px 9px; border: 1.5px solid var(--muted); }
+.cq-badge.cq-visited, .cq-badge.cq-interested { border-color: var(--siege); }
+.cq-badge.cq-not_interested { border-color: var(--lost); }
+.cq-badge.cq-client { border-color: var(--owner); }
+.cq-row { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 9px; align-items: center; width: 100%; margin-top: 5px; text-align: left; background: var(--bg-2); cursor: pointer; }
+.cq-row small { display: block; color: var(--muted); }
+.cq-empty { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 40px; text-align: center; color: var(--muted); pointer-events: none; }
+.cq-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+/* The map makes room for an open side panel. On narrow panels the detail takes the place of the list. */
+@container (min-width: 761px) {
+  .with-list .cq-map { left: 320px; width: calc(100% - 320px); }
+  .with-detail .cq-map { width: calc(100% - 320px); }
+}
+@container (min-width: 1081px) {
+  .with-list.with-detail .cq-map { width: calc(100% - 640px); }
+}
+@container (max-width: 1080px) {
+  .with-list.with-detail .cq-list { display: none; }
+  .with-list.with-detail .cq-map { left: 0; }
+}
+@container (max-width: 760px) {
+  .cq-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 4px; }
+  .cq-card { grid-template-columns: auto minmax(0, 1fr); padding: 5px; }
+  .cq-card span { grid-column: 1 / -1; font-size: 10px; }
+  .cq-card small { display: none; }
+  .cq-card i { height: 16px; }
+}

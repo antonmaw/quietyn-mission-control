@@ -1,0 +1,6 @@
+{
+  "id": "github",
+  "name": "GitHub repositories",
+  "reads": ["repos"],
+  "token_env": "GITHUB_TOKEN"
+}

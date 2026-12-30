@@ -1,0 +1,7 @@
+{
+  "id": "alerts",
+  "source": "alerts",
+  "slot": "main",
+  "title": "Alerts",
+  "kind": "card"
+}

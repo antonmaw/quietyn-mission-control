@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="/themes/logo.svg">
+  <title>Prospects street map</title>
+  <link rel="stylesheet" href="/maps/street/vendor/leaflet-1.9.4/leaflet.css">
+  <link rel="stylesheet" href="/maps/street/vendor/maplibre-gl-6.21.0/maplibre-gl.css">
+  <link rel="stylesheet" href="/maps/street/street.css">
+</head>
+<body>
+  <header>
+    <h1 data-i18n="streetTitle">Prospects street map</h1>
+    <div class="st-controls">
+      <label><span data-i18n="streetStatus">Status</span><select id="status"></select></label>
+      <label><span data-i18n="conquestSector">Sector</span><select id="sector"></select></label>
+      <span id="count" role="status"></span>
+      <span id="demo" class="st-demo" data-i18n="streetDemo" hidden>Fictional prospects</span>
+      <a id="wayOut" href="/" target="_top" data-i18n="streetBack">Back to the dashboard</a>
+    </div>
+    <p id="notice" class="st-notice" role="status" hidden></p>
+  </header>
+  <main>
+    <div id="map" role="application"></div>
+    <aside id="card" class="st-card" role="dialog" hidden>
+      <button type="button" id="cardClose" class="st-close">×</button>
+      <div id="cardBody"></div>
+    </aside>
+  </main>
+  <section id="unplaced" hidden>
+    <h2 data-i18n="streetUnplaced">Without coordinates</h2>
+    <ul id="unplacedList"></ul>
+  </section>
+  <script src="/maps/street/vendor/leaflet-1.9.4/leaflet.js"></script>
+  <script src="/maps/street/icons.js"></script>
+  <script src="/maps/street/card.js"></script>
+  <script src="/maps/street/street.js"></script>
+</body>
+</html>

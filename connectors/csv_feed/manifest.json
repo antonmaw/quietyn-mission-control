@@ -1,0 +1,5 @@
+{
+  "id": "csv_feed",
+  "name": "CSV feed",
+  "reads": ["routines", "contacts", "prospects"]
+}

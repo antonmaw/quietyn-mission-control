@@ -1,0 +1,14 @@
+[
+  {"time": "08:10", "title": "Morning bakes closed", "detail": "Harbor Bakery finished the first two batches.", "bot": "Bakery · Kitchen"},
+  {"time": "09:05", "title": "Order board checked", "detail": "Bakery · Orders confirmed the morning list.", "bot": "Bakery · Orders"},
+  {"time": "09:40", "title": "Delivery board updated", "detail": "North Workshop published the weekly delivery board.", "bot": "Workshop · Delivery"},
+  {"time": "10:15", "title": "Panel patch noted", "detail": "Workshop · Code left a short patch note.", "bot": "Workshop · Code"},
+  {"time": "11:05", "title": "Afternoon routes published", "detail": "Clear Route posted the afternoon plan.", "bot": "Route · Plan"},
+  {"time": "11:40", "title": "Fleet note closed", "detail": "Van 3 left the shop and rejoined the fleet.", "bot": "Route · Fleet"},
+  {"time": "12:20", "title": "Volunteer list drafted", "detail": "Open House drafted the Thursday volunteer list.", "bot": "House · Programs"},
+  {"time": "13:00", "title": "Weekly bulletin queued", "detail": "House · Comms queued the weekly bulletin.", "bot": "House · Comms"},
+  {"time": "14:10", "title": "Idea card filed", "detail": "Ideas filed one demo idea card.", "bot": "Ideas · Delivery"},
+  {"time": "15:25", "title": "Change checklist closed", "detail": "Build · Review closed a fictional change list.", "bot": "Build · Review"},
+  {"time": "16:05", "title": "Boot check passed", "detail": "Build · Code finished the demo boot check.", "bot": "Build · Code"},
+  {"time": "17:30", "title": "Notice board refreshed", "detail": "Ops · Shift refreshed the fictional notice board.", "bot": "Ops · Shift"}
+]
