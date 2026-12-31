@@ -1,4 +1,4 @@
-[![Watch Quietyn ep01 on YouTube](https://img.youtube.com/vi/wrHtRzrVv7c/maxresdefault.jpg)](https://youtu.be/wrHtRzrVv7c)
+[![Watch Quietyn ep01 on YouTube](https://img.youtube.com/vi/uJGm8Nfdrg4/maxresdefault.jpg)](https://youtu.be/uJGm8Nfdrg4)
 
 ▶ *Watch ep01: I wrote myself.*
 
